@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Implement AdaDelta Update Step](https://www.tensortonic.com/problems/adadelta-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized AdaDelta update in NumPy using running gradient and parameter-update averages without a manual learning rate. |
 | [Implement Adam Optimizer Step](https://www.tensortonic.com/problems/adam-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vectorized Adam optimizer step in NumPy with first and second moments, bias correction, and elementwise parameter updates. |
 | [Find a Go Group and Its Liberties](https://www.tensortonic.com/problems/alphago-l01-group-liberties?utm_source=github&utm_medium=community&utm_campaign=solutions) | Trace the orthogonally connected stones containing one occupied board point and collect every distinct empty intersection adjacent to that group. |
 | [Initialize Legal MCTS Edge Statistics](https://www.tensortonic.com/problems/alphago-l03-initialize-edge-statistics?utm_source=github&utm_medium=community&utm_campaign=solutions) | A newly expanded search node receives one edge for every action, but only legal actions receive prior mass. |
